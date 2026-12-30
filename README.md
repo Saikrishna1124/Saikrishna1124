@@ -72,6 +72,19 @@ Passionate Computer Science student specialising in **`AI & ML`**, with hands-on
 
 ---
 
+## Research Publication
+
+### CareerMap: A Comparative AI Framework for Resume Parsing, Skill Gap Analysis, and Intelligent Interview Assistance
+
+**International Journal of Computer Science Engineering Techniques (IJCSE)** · Vol. 10, Issue 4 · ISSN: 2455-135X · Aug 2026
+
+- Proposed an AI-driven career preparation framework integrating resume parsing, skill gap analysis, and intelligent interview assistance.
+- Formulated NLP models to extract candidate competencies and benchmark readiness against industry profiles.
+
+🔗 **[Read the Paper](https://www.ijcsejournal.org/careermap-comparative-ai-framework-resume-parsing-skill-gap-analysis/)** &nbsp;|&nbsp; 🔗 **[Publication Certificate](https://drive.google.com/file/d/1_vFyAsFXC9f47cWzVBkB3OZcZaOm-q2r/view?usp=sharing)**
+
+---
+
 ## What I Do
 
 - 💻 Build full-stack web applications
